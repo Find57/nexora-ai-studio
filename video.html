@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <title>AI Video Generator | Nexora AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">NEXORA<span> AI</span></a>
+    <a href="index.html" class="nav-button">← Home</a>
+  </header>
+
+  <main class="studio-section">
+    <span class="eyebrow">NEXORA CREATIVE LAB</span>
+    <h2>AI Video <span>Generator</span></h2>
+    <p>Transform your imagination into cinematic videos.</p>
+
+    <div class="price-card">
+
+      <label for="script">Enter Your Video Script</label>
+      <textarea id="script" rows="7"
+        placeholder="Write your story or describe the video you want to create..."></textarea>
+
+      <label for="videoStyle">Choose Video Style</label>
+      <select id="videoStyle">
+        <option value="Realistic">Realistic</option>
+        <option value="Cinematic">Cinematic</option>
+        <option value="Animation">Animation</option>
+        <option value="3D">3D Video</option>
+        <option value="Documentary">Documentary</option>
+      </select>
+
+      <label for="duration">Video Duration</label>
+      <select id="duration">
+        <option value="5">5 Seconds</option>
+        <option value="10">10 Seconds</option>
+        <option value="15">15 Seconds</option>
+        <option value="30">30 Seconds</option>
+      </select>
+
+      <label for="format">Video Format</label>
+      <select id="format">
+        <option value="16:9">Landscape (16:9)</option>
+        <option value="9:16">Portrait (9:16)</option>
+        <option value="1:1">Square (1:1)</option>
+      </select>
+
+      <button class="primary-btn" id="generateVideo">
+        Generate AI Video ✦
+      </button>
+
+      <p id="videoStatus">
+        Your cinematic video will appear here.
+      </p>
+
+      <div id="videoResult">
+        <video id="generatedVideo" controls></video>
+        <a id="downloadVideo" class="secondary-btn" download="nexora-video.mp4">
+          Download Video ↓
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="video.js"></script>
+</body>
+</html>
