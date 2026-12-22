@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <title>Picture to Video | Nexora AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">NEXORA<span> AI</span></a>
+    <a href="index.html" class="nav-button">← Home</a>
+  </header>
+
+  <main class="studio-section">
+    <span class="eyebrow">NEXORA CREATIVE LAB</span>
+    <h2>Picture to <span>Video</span></h2>
+    <p>Bring your images to life with AI motion.</p>
+
+    <div class="price-card">
+
+      <label for="imageUpload">Upload Your Image</label>
+      <input type="file" id="imageUpload" accept="image/png,image/jpeg,image/webp">
+
+      <div id="imagePreview">
+        <img id="previewImage" alt="Uploaded image preview">
+      </div>
+
+      <label for="motionPrompt">Describe the Motion</label>
+      <textarea id="motionPrompt" rows="5"
+        placeholder="Example: Make the camera slowly move forward while the clouds move..."></textarea>
+
+      <label for="motionStyle">Motion Style</label>
+      <select id="motionStyle">
+        <option value="Smooth">Smooth Motion</option>
+        <option value="Cinematic">Cinematic Camera</option>
+        <option value="Dynamic">Dynamic Motion</option>
+        <option value="Zoom">Slow Zoom</option>
+      </select>
+
+      <button class="primary-btn" id="animateBtn">
+        Animate My Image ✦
+      </button>
+
+      <p id="animateStatus">Your animated video will appear here.</p>
+
+      <div id="animatedResult">
+        <video id="animatedVideo" controls></video>
+        <a id="downloadAnimated" download="nexora-animation.mp4">
+          Download Video ↓
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="animate.js"></script>
+</body>
+</html>
