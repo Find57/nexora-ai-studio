@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexora AI Image Studio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070b19;color:#f4f7ff;font-family:Arial,sans-serif;padding:25px}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid #ffffff20}
+.logo{color:#54eaff;font-weight:800;letter-spacing:2px}
+a{color:#54eaff;text-decoration:none}
+main{max-width:850px;margin:65px auto}
+.tag{color:#54eaff;font-size:12px;letter-spacing:4px}
+h1{font-size:38px;margin:15px 0}
+p{color:#9daac3;line-height:1.7}
+.panel{margin-top:35px;padding:25px;background:#111a30;border:1px solid #ffffff20;border-radius:18px}
+label{display:block;margin:20px 0 10px}
+textarea,select{width:100%;padding:15px;background:#080f20;color:white;border:1px solid #34435f;border-radius:10px;font-size:15px}
+textarea{height:125px;resize:vertical}
+button{width:100%;padding:16px;margin-top:25px;border:0;border-radius:10px;background:linear-gradient(90deg,#42e4ef,#9575ff);font-weight:bold;font-size:16px;color:#07101c}
+#result{display:none;margin-top:25px;padding:20px;border:1px solid #54eaff55;border-radius:12px}
+#preview{height:220px;margin-top:15px;border-radius:12px;background:radial-gradient(circle at 50% 40%,#69eaff,#4b4caa 35%,#11152e 75%);display:grid;place-items:center;text-align:center;font-size:22px}
+.note{font-size:12px;margin-top:15px}
+@media(max-width:600px){body{padding:18px}main{margin:45px auto}h1{font-size:30px}.panel{padding:18px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">NEXORA AI</div>
+<a href="index.html">← Home</a>
+</header>
+
+<main>
+<div class="tag">YOUR CREATIVE SPACE</div>
+<h1>AI Image Generator</h1>
+<p>Turn your imagination into visual concepts. Describe your idea and customize your creative direction.</p>
+
+<section class="panel">
+<label for="prompt">Describe Your Image</label>
+<textarea id="prompt" placeholder="Example: A futuristic city beside a crystal clear river, cinematic lighting..."></textarea>
+
+<label for="style">Choose Image Style</label>
+<select id="style">
+<option>Cinematic Realism</option>
+<option>Photorealistic</option>
+<option>Fantasy</option>
+<option>Digital Art</option>
+<option>3D Render</option>
+</select>
+
+<label for="ratio">Image Format</label>
+<select id="ratio">
+<option>Square (1:1)</option>
+<option>Landscape (16:9)</option>
+<option>Portrait (9:16)</option>
+</select>
+
+<button onclick="generateDemo()">Generate Preview</button>
+
+<div id="result">
+<h3>Your Creative Preview</h3>
+<div id="preview">NEXORA AI</div>
+<p id="description"></p>
+<p class="note">Demo preview only. Real AI image generation will be connected through an AI API.</p>
+</div>
+</section>
+</main>
+
+<script>
+function generateDemo(){
+const prompt=document.getElementById("prompt").value.trim();
+if(!prompt){
+alert("Please describe your image first.");
+return;
+}
+document.getElementById("description").textContent=
+"Prompt: "+prompt+" | Style: "+
+document.getElementById("style").value+" | Format: "+
+document.getElementById("ratio").value;
+document.getElementById("result").style.display="block";
+}
+</script>
+</body>
+</html>
