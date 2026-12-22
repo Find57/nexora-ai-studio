@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <title>AI Image Generator | Nexora AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">NEXORA<span> AI</span></a>
+    <a href="index.html" class="nav-button">← Home</a>
+  </header>
+
+  <main class="studio-section">
+    <span class="eyebrow">NEXORA CREATIVE LAB</span>
+    <h2>AI Image <span>Generator</span></h2>
+    <p>Turn your imagination into stunning visuals.</p>
+
+    <div class="price-card">
+      <label for="prompt">Describe your image</label>
+      <textarea id="prompt" rows="5"
+        placeholder="A futuristic city surrounded by mountains at sunset..."></textarea>
+
+      <label for="style">Choose Image Style</label>
+      <select id="style">
+        <option>Realistic</option>
+        <option>Cinematic</option>
+        <option>3D Art</option>
+        <option>Anime</option>
+        <option>Digital Art</option>
+      </select>
+
+      <label for="ratio">Image Size</label>
+      <select id="ratio">
+        <option value="1:1">Square (1:1)</option>
+        <option value="16:9">Landscape (16:9)</option>
+        <option value="9:16">Portrait (9:16)</option>
+      </select>
+
+      <button class="primary-btn" id="generateBtn" type="button">
+        Generate Image ✦
+      </button>
+
+      <p id="status">Your generated image will appear below.</p>
+
+      <div id="result">
+        <img id="generatedImage" alt="Generated AI artwork">
+        <a id="downloadBtn" class="secondary-btn" download="nexora-ai-image.png">
+          Download Image ↓
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <script src="image.js"></script>
+</body>
+</html>
