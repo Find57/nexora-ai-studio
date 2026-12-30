@@ -536,3 +536,185 @@ footer {
     max-height: 300px;
   }
 }
+
+/* =================================
+   NEXORA AI LANGUAGE WELCOME POPUP
+================================= */
+
+.language-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(2, 4, 15, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  animation: overlayAppear 0.3s ease forwards;
+}
+
+.language-popup {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  padding: 38px 28px 25px;
+  overflow: hidden;
+  text-align: center;
+  background: linear-gradient(145deg, #17172e, #090d1c);
+  border: 1px solid rgba(139, 92, 246, 0.65);
+  border-radius: 22px;
+  box-shadow:
+    0 0 35px rgba(124, 58, 237, 0.25),
+    0 0 80px rgba(34, 211, 238, 0.08);
+  animation: popupShock 0.55s cubic-bezier(.16, 1.2, .3, 1) forwards;
+}
+
+.popup-glow {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #7c3aed;
+  filter: blur(85px);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.popup-eyebrow {
+  position: relative;
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.popup-logo {
+  position: relative;
+  margin-top: 18px;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.popup-logo span {
+  color: #22d3ee;
+}
+
+.language-popup h2 {
+  position: relative;
+  margin: 24px 0 10px;
+  color: #ffffff;
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: 1px;
+}
+
+.language-popup > p {
+  position: relative;
+  margin-bottom: 25px;
+  color: #a5b4c8;
+  font-size: 13px;
+}
+
+.language-options {
+  position: relative;
+  display: grid;
+  gap: 12px;
+}
+
+.language-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  text-align: left;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 13px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.language-option:hover {
+  background: rgba(124, 58, 237, 0.2);
+  border-color: #22d3ee;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.12);
+}
+
+.language-option:active {
+  transform: scale(0.97);
+}
+
+.language-flag {
+  font-size: 28px;
+}
+
+.language-option strong,
+.language-option small {
+  display: block;
+}
+
+.language-option strong {
+  font-size: 15px;
+}
+
+.language-option small {
+  margin-top: 4px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.language-arrow {
+  margin-left: auto;
+  color: #22d3ee;
+  font-size: 20px;
+}
+
+.popup-footer {
+  position: relative;
+  margin-top: 25px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  color: #64748b;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+@keyframes overlayAppear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popupShock {
+  0% {
+    opacity: 0;
+    transform: scale(0.55) rotate(-5deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .language-popup {
+    padding: 32px 20px 22px;
+  }
+
+  .language-popup h2 {
+    font-size: 28px;
+  }
+}
+
