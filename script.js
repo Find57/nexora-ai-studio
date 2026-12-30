@@ -38,4 +38,52 @@ document.addEventListener("DOMContentLoaded", () => {
 
   }
 
+  // =================================
+  // LANGUAGE SELECTION SYSTEM
+  // =================================
+
+  const languageOverlay = document.getElementById("languageOverlay");
+  const languageButtons = document.querySelectorAll(".language-option");
+
+  const savedLanguage = localStorage.getItem("nexoraLanguage");
+
+  // Restore previously selected language
+  if (savedLanguage) {
+
+    document.documentElement.lang = savedLanguage;
+
+    if (languageOverlay) {
+      languageOverlay.style.display = "none";
+    }
+
+  } else {
+
+    document.documentElement.lang = "en";
+
+  }
+
+  // Save selected language
+  languageButtons.forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      const selectedLanguage = button.dataset.language;
+
+      localStorage.setItem("nexoraLanguage", selectedLanguage);
+
+      document.documentElement.lang = selectedLanguage;
+
+      if (languageOverlay) {
+        languageOverlay.style.opacity = "0";
+        languageOverlay.style.transition = "opacity 0.3s ease";
+
+        setTimeout(() => {
+          languageOverlay.style.display = "none";
+        }, 300);
+      }
+
+    });
+
+  });
+
 });
