@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,9 +9,10 @@
   <title>Nexora AI Studio | Imagine. Create. Inspire.</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  
-<!-- NEXORA LANGUAGE WELCOME POPUP -->
+
+<!-- LANGUAGE WELCOME POPUP -->
 <div class="language-overlay" id="languageOverlay">
   <div class="language-popup">
 
@@ -20,9 +22,11 @@
 
     <div class="popup-logo">NEXORA<span> AI</span></div>
 
-    <h2>WELCOME<br>TO THE FUTURE.</h2>
+    <h2 data-i18n="welcomeTitle">WELCOME<br>TO THE FUTURE.</h2>
 
-    <p>Select your language to enter AI Studio.</p>
+    <p data-i18n="welcomeDescription">
+      Select your language to enter AI Studio.
+    </p>
 
     <div class="language-options">
 
@@ -61,120 +65,265 @@
 
   </div>
 </div>
-<!-- END LANGUAGE WELCOME POPUP -->
+<!-- END LANGUAGE POPUP -->
 
 
-  <div class="background-glow"></div>
+<div class="background-glow"></div>
 
-  <header class="navbar">
-    <a href="#" class="logo">NEXORA<span> AI</span></a>
-    <button class="menu-btn" id="menuBtn">☰</button>
-    <nav id="navigation">
-      <a href="#home">Home</a>
-      <a href="#studio">AI Studio</a>
-      <a href="#features">Features</a>
-      <a href="#pricing">Pricing</a>
-    </nav>
-    <a href="#studio" class="nav-button">Start Creating ↗</a>
-  </header>
+<!-- NAVIGATION -->
+<header class="navbar">
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <span class="eyebrow">✦ THE FUTURE OF CREATION</span>
-        <h1>Imagine Beyond.<br><span>Create Anything.</span></h1>
-        <p>
-          Transform your imagination into cinematic AI images
-          and videos. One creative studio. Unlimited possibilities.
+  <a href="#" class="logo">NEXORA<span> AI</span></a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav id="navigation">
+    <a href="#home" data-i18n="home">Home</a>
+    <a href="#studio" data-i18n="studio">AI Studio</a>
+    <a href="#features" data-i18n="features">Features</a>
+    <a href="#pricing" data-i18n="pricing">Pricing</a>
+  </nav>
+
+  <a href="#studio" class="nav-button" data-i18n="startCreating">
+    Start Creating ↗
+  </a>
+
+</header>
+
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <span class="eyebrow" data-i18n="heroEyebrow">
+        ✦ THE FUTURE OF CREATION
+      </span>
+
+      <h1>
+        <span data-i18n="heroTitle">Imagine Beyond.</span><br>
+        <span data-i18n="heroSubtitle">Create Anything.</span>
+      </h1>
+
+      <p data-i18n="heroDescription">
+        Transform your imagination into cinematic AI images
+        and videos. One creative studio. Unlimited possibilities.
+      </p>
+
+      <div class="hero-actions">
+
+        <a href="#studio" class="primary-btn" data-i18n="exploreStudio">
+          Explore AI Studio ↗
+        </a>
+
+        <a href="#features" class="secondary-btn" data-i18n="discoverMore">
+          Discover More
+        </a>
+
+      </div>
+
+      <div class="hero-note" data-i18n="heroNote">
+        ✦ IMAGE GENERATION · AI VIDEO · CINEMATIC STUDIO
+      </div>
+
+    </div>
+
+
+    <div class="hero-visual">
+
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="visual-ring"></div>
+
+      <div class="visual-center">N<span>✦</span></div>
+
+      <div class="floating-label label-one">AI IMAGE</div>
+      <div class="floating-label label-two">AI VIDEO</div>
+      <div class="floating-label label-three">CREATIVE FLOW</div>
+
+    </div>
+
+  </section>
+
+
+  <!-- AI STUDIO -->
+  <section class="studio-section" id="studio">
+
+    <span class="eyebrow" data-i18n="studioEyebrow">
+      YOUR CREATIVE SPACE
+    </span>
+
+    <h2 data-i18n="studioTitle">
+      Welcome to AI Studio
+    </h2>
+
+    <p data-i18n="studioDescription">
+      Choose your creative starting point.
+    </p>
+
+
+    <div class="studio-grid">
+
+      <a href="image.html" class="studio-card">
+
+        <span class="card-icon">✧</span>
+
+        <h3 data-i18n="imageTitle">AI Image Generator</h3>
+
+        <p data-i18n="imageDescription">
+          Turn written ideas into beautiful AI visuals.
         </p>
-        <div class="hero-actions">
-          <a href="#studio" class="primary-btn">Explore AI Studio ↗</a>
-          <a href="#features" class="secondary-btn">Discover More</a>
-        </div>
-        <div class="hero-note">✦ IMAGE GENERATION · AI VIDEO · CINEMATIC STUDIO</div>
+
+        <span class="card-link" data-i18n="imageLink">
+          Explore Generator ↗
+        </span>
+
+      </a>
+
+
+      <a href="video.html" class="studio-card">
+
+        <span class="card-icon">▶</span>
+
+        <h3 data-i18n="videoTitle">Script to Video</h3>
+
+        <p data-i18n="videoDescription">
+          Transform scripts into cinematic AI videos.
+        </p>
+
+        <span class="card-link" data-i18n="videoLink">
+          Create Video ↗
+        </span>
+
+      </a>
+
+
+      <a href="animate.html" class="studio-card">
+
+        <span class="card-icon">◈</span>
+
+        <h3 data-i18n="animateTitle">Picture to Video</h3>
+
+        <p data-i18n="animateDescription">
+          Bring your still images to life with motion.
+        </p>
+
+        <span class="card-link" data-i18n="animateLink">
+          Animate Image ↗
+        </span>
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- FEATURES -->
+  <section class="features-section" id="features">
+
+    <span class="eyebrow" data-i18n="featuresEyebrow">
+      CREATIVE POSSIBILITIES
+    </span>
+
+    <h2 data-i18n="featuresTitle">
+      Everything Starts With An Idea.
+    </h2>
+
+    <div class="feature-list">
+
+      <div data-i18n="featureOne">
+        01 — Cinematic Scene Creation
       </div>
 
-      <div class="hero-visual">
-        <div class="orb orb-one"></div>
-        <div class="orb orb-two"></div>
-        <div class="visual-ring"></div>
-        <div class="visual-center">N<span>✦</span></div>
-        <div class="floating-label label-one">AI IMAGE</div>
-        <div class="floating-label label-two">AI VIDEO</div>
-        <div class="floating-label label-three">CREATIVE FLOW</div>
+      <div data-i18n="featureTwo">
+        02 — Background Customization
       </div>
-    </section>
 
-    <section class="studio-section" id="studio">
-      <span class="eyebrow">YOUR CREATIVE SPACE</span>
-      <h2>Welcome to <span>AI Studio</span></h2>
-      <p>Choose your creative starting point.</p>
-
-      
-<div class="studio-grid">
-
-  <a href="image.html" class="studio-card">
-    <span class="card-icon">✧</span>
-    <h3>AI Image Generator</h3>
-    <p>Turn written ideas into beautiful AI visuals.</p>
-    <span class="card-link">Explore Generator ↗</span>
-  </a>
-
-  <a href="video.html" class="studio-card">
-    <span class="card-icon">▶</span>
-    <h3>Script to Video</h3>
-    <p>Transform scripts into cinematic AI videos.</p>
-    <span class="card-link">Create Video ↗</span>
-  </a>
-
-  <a href="animate.html" class="studio-card">
-    <span class="card-icon">◈</span>
-    <h3>Picture to Video</h3>
-    <p>Bring your still images to life with motion.</p>
-    <span class="card-link">Animate Image ↗</span>
-  </a>
-
-</div>
-
-    </section>
-
-    <section class="features-section" id="features">
-      <span class="eyebrow">CREATIVE POSSIBILITIES</span>
-      <h2>Everything Starts With <span>An Idea.</span></h2>
-      <div class="feature-list">
-        <div>01 — Cinematic Scene Creation</div>
-        <div>02 — Background Customization</div>
-        <div>03 — Music & Sound Effects</div>
-        <div>04 — Creative Styles & Motion</div>
+      <div data-i18n="featureThree">
+        03 — Music & Sound Effects
       </div>
-    </section>
 
-    <section class="pricing-section" id="pricing">
-      <span class="eyebrow">SIMPLE SUBSCRIPTIONS</span>
-      <h2>Choose Your <span>Creative Plan.</span></h2>
-      <div class="pricing-grid">
-        <div class="price-card">
-          <h3>Basic</h3>
-          <p>For individual creators.</p>
-        </div>
-        <div class="price-card featured">
-          <h3>Business</h3>
-          <p>For growing creative teams.</p>
-        </div>
-        <div class="price-card">
-          <h3>Pro</h3>
-          <p>For advanced creators.</p>
-        </div>
+      <div data-i18n="featureFour">
+        04 — Creative Styles & Motion
       </div>
-    </section>
-  </main>
 
-  <footer>
-    <a href="#" class="logo">NEXORA<span> AI</span></a>
-    <p>Imagine It. Create It. Experience It.</p>
-    <small>© 2026 Nexora AI Studio. All rights reserved.</small>
-  </footer>
+    </div>
 
-  <script src="script.js"></script>
+  </section>
+
+
+  <!-- PRICING -->
+  <section class="pricing-section" id="pricing">
+
+    <span class="eyebrow" data-i18n="pricingEyebrow">
+      SIMPLE SUBSCRIPTIONS
+    </span>
+
+    <h2 data-i18n="pricingTitle">
+      Choose Your Creative Plan.
+    </h2>
+
+    <div class="pricing-grid">
+
+      <div class="price-card">
+
+        <h3 data-i18n="basicPlan">Basic</h3>
+
+        <p data-i18n="basicDescription">
+          For individual creators.
+        </p>
+
+      </div>
+
+
+      <div class="price-card featured">
+
+        <h3 data-i18n="businessPlan">Business</h3>
+
+        <p data-i18n="businessDescription">
+          For growing creative teams.
+        </p>
+
+      </div>
+
+
+      <div class="price-card">
+
+        <h3 data-i18n="proPlan">Pro</h3>
+
+        <p data-i18n="proDescription">
+          For advanced creators.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <a href="#" class="logo">NEXORA<span> AI</span></a>
+
+  <p data-i18n="footerTagline">
+    Imagine It. Create It. Experience It.
+  </p>
+
+  <small data-i18n="copyright">
+    © 2026 Nexora AI Studio. All rights reserved.
+  </small>
+
+</footer>
+
+
+<script src="script.js"></script>
+
 </body>
 </html>
